@@ -1,5 +1,3 @@
-## Install Android SDK
-### Example for debian wheezy amd64
 * `aptitude install openjdk-6-jdk openjdk-6-jre`
 * We have to use multiarch.
     * `dpkg --add-architecture i386`
