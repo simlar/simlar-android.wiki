@@ -54,7 +54,7 @@ echo <EOF >> .kde/env/set-path.sh
 export ANDROID_NDK=/home/ben/dev/android/android-ndk/android-ndk-r9/
 export ANDROID_SDK=/home/ben/dev/android/android-sdk/adt-bundle-linux-x86_64-20130514/sdk/
 export ANDROID_SDK_ECLIPSE=/home/ben/dev/android/android-sdk/adt-bundle-linux-x86_64-20130514/eclipse/
-export PATH=$PATH:$ANDROID_SDK/tools:$ANDROID_SDK/platform-tools:$ANDROID_NDK:$ANDROID_SDK_ECLIPSE
+export PATH=\$PATH:\$ANDROID_SDK/tools:\$ANDROID_SDK/platform-tools:\$ANDROID_NDK:\$ANDROID_SDK_ECLIPSE
 
 export SIMLAR_KEYSTORE=/home/ben/dev/android/simlar-release-key.keystore
 
