@@ -1,0 +1,1 @@
+1. Ask for a test account at devel@simlar.org
