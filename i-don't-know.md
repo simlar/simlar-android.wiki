@@ -1,1 +1,0 @@
-i just write my first wiki text, hopefully
