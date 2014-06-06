@@ -49,7 +49,7 @@ export PATH=$PATH:$ANDROID_SDK/tools:$ANDROID_SDK/platform-tools:$ANDROID_NDK
     * Setting environment variables kde wide to let you start eclipse from the android sdk bundle via ALT+F2:
 ```
 mkdir -p .kde/env
-echo <EOF >> .kde/env/set-path.sh
+cat <<EOF > .kde/env/set-path.sh
 #!/bin/sh
 export ANDROID_NDK=/home/ben/dev/android/android-ndk/android-ndk-r9/
 export ANDROID_SDK=/home/ben/dev/android/android-sdk/adt-bundle-linux-x86_64-20130514/sdk/
