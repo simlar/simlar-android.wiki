@@ -5,13 +5,13 @@
 * read your test messages (SMS of MMS) / receive text messages (SMS)
     * This permission is only uses during registration, in order to read the registration SMS automatically.
 * take pictures and videos
-    * Video calls are planned
+    * Video calls are planned.
 * record audio
     * Well, Simlar is a telephony app.
 * read your contacts
     * Simlar finds your contacts having installed Simlar too based on your telephone number.
 * read the contents of your USB storage
-    * Contacts photos or a custom ringtone may be here
+    * Contacts photos or a custom ringtone may be here.
 * find accounts on the devices
     * This is needed for push notifications.
 * full network access: receive data from internet / view network connections
@@ -20,4 +20,4 @@
     * Simlar wants to vibrate on incoming calls.
     * Simlar needs to prevent the phone from going to sleep during a call.
 * change your audio settings
-    * E.g.: Change to ringing mode for incoming calls
+    * E.g.: Change to ringing mode for incoming calls.
