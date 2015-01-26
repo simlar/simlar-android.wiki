@@ -7,10 +7,17 @@
 * Take pictures and videos
     * Video Calls are planned
 * record Audio
-    * 
+    * Well, Simlar is a telephony app.
 * read your contacts
+    * Simlar finds your contacts having installed Simlar too based on your telephone number.
 * read the contents of your USB storage
+    * Contacts photos or a custom ringtone may be here
 * find accounts on the devices
+    * This is needed for push notifications.
 * full network access: receive data from internet / view network connections
+    * Simlar make calls over the internet.
 * control vibration/prevent phone from sleeping
+    * Simlar wants to vibrate on incoming calls.
+    * Simlar needs to preven the phone from going to sleep during a call.
 * change your audio settings
+    * E.g.: Change to ringing mode
