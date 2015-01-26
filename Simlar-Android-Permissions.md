@@ -8,3 +8,9 @@
 ** Video Calls are planned
 * record Audio
 ** 
+* read your contacts
+* read the contents of your USB storage
+* find accounts on the devices
+* full network access: receive data from internet / view network connections
+* control vibration/prevent phone from sleeping
+* change your audio settings
