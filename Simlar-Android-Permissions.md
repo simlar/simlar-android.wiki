@@ -1,23 +1,26 @@
 # This document is work in progress
 
 * directly call phone numbers / read phone status and identity
-    * This permission allows Simlar to handle normal incoming phone calls. E.g. if your are talking to s.o. with Simlar and normal (GSM) phone call comes in.
+    * This permission allows Simlar to handle normal incoming phone calls. E.g. if 
+your are talking to s.o. with Simlar and a normal (GSM) phone call comes in.
 * read your test messages (SMS of MMS) / receive text messages (SMS)
-    * This permission is only uses during registration, in order to read the registration SMS automatically.
-* take pictures and videos
+    * This permission is only used during registration, in order to read the 
+registration SMS automatically.
     * Video calls are planned.
 * record audio
     * Well, Simlar is a telephony app.
 * read your contacts
-    * Simlar finds your contacts having installed Simlar too based on your telephone number.
+    * Simlar finds your all of your contacts that have Simlar installed as well 
+based on the telephone numbers of your address book.
 * read the contents of your USB storage
     * Contacts photos or a custom ringtone may be here.
 * find accounts on the devices
     * This is needed for push notifications.
-* full network access: receive data from internet / view network connections
+* full network access: receive data from the internet / view network connections
+Simlar makes calls over the internet.
     * Simlar make calls over the internet.
 * control vibration/prevent phone from sleeping
-    * Simlar wants to vibrate on incoming calls.
-    * Simlar needs to prevent the phone from going to sleep during a call.
+    * Simlar wants to make your phone vibrate on incoming calls.
+    * Simlar needs to prevent the phone from going to sleep mode during a call.
 * change your audio settings
     * E.g.: Change to ringing mode for incoming calls.
