@@ -1,9 +1,9 @@
 # This document is work in progress
 
-* **Your Messages** - read your text messages (SMS or MMS) / receive text messages (SMS)
+* **Your Messages** - read and receive text messages (SMS)
     * This permission is only used during registration, in order to read the 
 registration SMS automatically.
-* **Network communication** - full network access: receive data from the internet / view network connections
+* **Network communication** - full network access: receive data from the internet
     * Simlar makes calls over the internet.
 * **Your personal information** - read your contacts
     * In order to find all of your contacts that have Simlar installed as well based on the telephone numbers of your address book.
