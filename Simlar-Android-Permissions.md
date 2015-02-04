@@ -3,7 +3,7 @@
 * directly call phone numbers / read phone status and identity
     * This permission allows Simlar to handle normal incoming phone calls. E.g. if 
 your are talking to s.o. with Simlar and a normal (GSM) phone call comes in.
-* read your test messages (SMS of MMS) / receive text messages (SMS)
+* read your text messages (SMS or MMS) / receive text messages (SMS)
     * This permission is only used during registration, in order to read the 
 registration SMS automatically.
     * Video calls are planned.
