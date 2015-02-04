@@ -24,25 +24,20 @@ your are talking to s.o. with Simlar and a normal (GSM) phone call comes in.
 * find accounts on the devices
     * This is needed for push notifications.
 
+                            **Deutsch**
 * **Ihre Nachrichten** – SMS empfangen und lesen 
     * Wird nur für die Registrierungs-SMS benötigt. 
-
 * **Ihre persönlichen Informationen** – Kontakte lesen
     * Damit Simlar alle Kontakte im Telefonbuch findet, die ebenfalls Simlar installiert haben.
-
 * **Netzwerkkommunikation** – voller Netzwerkzugriff
     * Damit Simlar Internetzugriff bekommt. Die Anrufe bei Simlar laufen über das Internet.
-
 * **Anrufe** – Telefonstatus und Identität abrufen
    * Damit Simlar auch normale GSM-Anrufe registriert, z.B. während eines Simlar-Gesprächs.
-
 * **Kostenpflichtige Dienste** – Telefonnummern direkt anrufen
-
 * **Hardware-Steuerelemente** – Audio, Video und Bilder aufnehmen
    * Audio: Braucht Simlar zum Telefonieren.
    * Video: Video-Anrufe sind geplant.
    * Bilder: Um Profilfotos zu den Kontakten hinzuzufügen (ebenfalls geplant).
-
 * **System-Tools** – Standby-Modus deaktivieren
    * Damit Simlar nicht in den Ruhemodus wechselt während des Gesprächs.
    * Ermöglicht Vibration während eines eingehenden Anrufs.
