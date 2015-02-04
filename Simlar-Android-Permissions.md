@@ -1,5 +1,6 @@
 # This document is work in progress
 
+                             **English**
 * **Your Messages** - read and receive text messages (SMS)
     * This permission is only used during registration, in order to read the 
 registration SMS automatically.
