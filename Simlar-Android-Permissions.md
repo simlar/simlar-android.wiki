@@ -10,7 +10,7 @@ registration SMS automatically.
 * record audio
     * Well, Simlar is a telephony app.
 * read your contacts
-    * Simlar finds your all of your contacts that have Simlar installed as well 
+    * Simlar finds all of your contacts that have Simlar installed as well 
 based on the telephone numbers of your address book.
 * read the contents of your USB storage
     * Contacts photos or a custom ringtone may be here.
