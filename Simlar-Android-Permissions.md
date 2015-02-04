@@ -17,8 +17,7 @@ based on the telephone numbers of your address book.
 * find accounts on the devices
     * This is needed for push notifications.
 * full network access: receive data from the internet / view network connections
-Simlar makes calls over the internet.
-    * Simlar make calls over the internet.
+    * Simlar makes calls over the internet.
 * control vibration/prevent phone from sleeping
     * Simlar wants to make your phone vibrate on incoming calls.
     * Simlar needs to prevent the phone from going to sleep mode during a call.
