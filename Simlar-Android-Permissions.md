@@ -1,4 +1,4 @@
-### This document is work in progress
+#### This document is work in progress / Wir arbeiten noch an diesem Dokument.
 
                              **English**
 * **Your Messages** - read and receive text messages (SMS)
