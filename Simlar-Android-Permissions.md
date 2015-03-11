@@ -16,7 +16,7 @@ registration SMS automatically.
     * This permission allows Simlar to handle normal incoming phone calls. E.g. if 
 your are talking to s.o. with Simlar and a normal (GSM) phone call comes in.
 * **Services that cost you money** - directly call phone numbers
-    * We hope to remove this in the next release. But it sill needs some testing.
+    * We hope to remove this in the next release. But it sill needs some more testing.
 * **System tools** - prevent phone from sleeping/control vibration
     * Simlar wants to make your phone vibrate on incoming calls.
     * Simlar needs to prevent the phone from going to sleep mode during a call.
