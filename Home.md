@@ -1,7 +1,7 @@
-Welcome to simlar.
+Welcome to Simlar.
 
-simlar is at absolute alpha state. If you are brave, you might want to [[try it out|Become-Tester]].
+You might want to become a [[Android beta tester|Become-Tester]].
 
-Developers wanting to help may find compile instructions [[here|Build-Environment-Example:-debian-wheezy-amd64-kde]].
+Developers wanting to help may find instructions to set up an Android build environment [[here|Build-Environment-Example:-debian-wheezy-amd64-kde]].
 
-Any help is greatly appreciated. E.g. writing documents, reporting bugs, coding, ... 
+Any help is highly appreciated. E.g. writing documents, reporting bugs, coding,...
