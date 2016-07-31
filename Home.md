@@ -1,6 +1,6 @@
 Welcome to Simlar.
 
-You might want to become a [[Android beta tester|Become-Tester]].
+You might want to become a [[Android beta tester|Become-An-Android-Tester]].
 
 Developers wanting to help may find instructions to set up an Android build environment [[here|Build-Environment-Example:-debian-wheezy-amd64-kde]].
 
